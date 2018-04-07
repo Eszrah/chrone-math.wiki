@@ -9,3 +9,4 @@ Here are classes I plain to implement:
 * Point
 * Matrix
 * Qauternion
+* Radian and Degree
